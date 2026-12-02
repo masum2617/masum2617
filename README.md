@@ -6,18 +6,19 @@
 <p>
 I’m a full-stack software engineer with 4+ years of experience building business applications with Java, Spring Boot, React, PostgreSQL, and Oracle. My experience spans healthcare and construction management software, and I’m currently developing an independent SaaS ERP product.
 </p>
-<p>
-  <ul>
-    <li>🌐 My Portfolio: [bitsofmasum.com](https://www.bitsofmasum.com/)</li>
-    <li>📧 Email: [masum2617@gmail.com](mailto:masum2617@gmail.com)</li>
-  </ul>
-</p>
-- Portfolio: [bitsofmasum.com](https://www.bitsofmasum.com/)
-- 📫 How to reach me **masum2617@gmail.com**
+<ul>
+  <li>🌐 My Portfolio: <a href="https://www.bitsofmasum.com/">bitsofmasum.com</a></li>
+  <li>📧 Email: <a href="mailto:masum2617@gmail.com">masum2617@gmail.com</a></li>
+</ul>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/masum-hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="masum-hasan" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/masum-hasan" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+ <a href="mailto:masum2617@gmail.com">
+  <img align="center" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" height="30" width="40" />
+</a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
