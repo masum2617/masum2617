@@ -5,8 +5,12 @@
 
 <p>
 I’m a full-stack software engineer with 4+ years of experience building business applications with Java, Spring Boot, React, PostgreSQL, and Oracle. My experience spans healthcare and construction management software, and I’m currently developing an independent SaaS ERP product.
-
-  
+</p>
+<p>
+  <ul>
+    <li>🌐 My Portfolio: [bitsofmasum.com](https://www.bitsofmasum.com/)</li>
+    <li>📧 Email: [masum2617@gmail.com](mailto:masum2617@gmail.com)</li>
+  </ul>
 </p>
 - Portfolio: [bitsofmasum.com](https://www.bitsofmasum.com/)
 - 📫 How to reach me **masum2617@gmail.com**
