@@ -1,8 +1,13 @@
 <h1 align="center">Hi 👋, I'm Masum Hasan</h1>
-<h3 align="center">Software Engineer || Java || Spring Boot || ReactJs || JavaScript</h3>
+<h3 align="center">Full Software Engineer || Java || Spring Boot || ReactJs || JavaScript</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=masum2617&label=Profile%20views&color=0e75b6&style=flat" alt="masum2617" /> </p>
 
+<p>
+I’m a full-stack software engineer with 4+ years of experience building business applications with Java, Spring Boot, React, PostgreSQL, and Oracle. My experience spans healthcare and construction management software, and I’m currently developing an independent SaaS ERP product.
+
+  
+</p>
 - Portfolio: [bitsofmasum.com](https://www.bitsofmasum.com/)
 - 📫 How to reach me **masum2617@gmail.com**
 
